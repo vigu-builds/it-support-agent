@@ -1,0 +1,14 @@
+# Core agent
+langgraph>=1.0,<2
+langchain-core>=1.0,<2
+# LLM providers (install all; choose one with LLM_PROVIDER in .env)
+langchain-openai>=1.0,<2
+langchain-google-genai>=3.0,<5
+langchain-ollama>=1.0,<2
+# Retrieval, UI, config
+rank-bm25>=0.2.2
+streamlit>=1.40
+python-dotenv>=1.0
+pydantic>=2.7
+# Tests
+pytest>=8
